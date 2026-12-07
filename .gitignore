@@ -1,0 +1,20 @@
+# Build & packaging outputs
+dist/
+build/
+*.spec
+*.exe
+
+# Python cache & bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments & test caches
+.venv/
+venv/
+.pytest_cache/
+
+# Local runtime config & IDE
+config.json
+.vscode/
+.idea/
